@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.EduTask" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        <item name="colorPrimaryContainer">@color/primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/on_primary_container</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorOnSecondary">@color/on_secondary</item>
+        <item name="colorSecondaryContainer">@color/secondary_container</item>
+        <item name="colorTertiary">@color/tertiary</item>
+        <item name="colorTertiaryContainer">@color/tertiary_container</item>
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorSurfaceVariant">@color/surface_variant</item>
+        <item name="colorOutline">@color/outline</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+
+    <style name="Theme.EduTask.Splash" parent="Theme.EduTask">
+        <item name="android:windowBackground">@color/splash_background</item>
+        <item name="android:statusBarColor">@color/primary_dark</item>
+        <item name="android:navigationBarColor">@color/primary</item>
+    </style>
+
+    <style name="Theme.EduTask.Pomodoro" parent="Theme.EduTask">
+        <item name="android:windowBackground">@color/pomodoro_background</item>
+        <item name="android:statusBarColor">@color/pomodoro_background</item>
+        <item name="android:navigationBarColor">@color/pomodoro_background</item>
+    </style>
+
+    <!-- Toolbar Styles -->
+    <style name="Widget.EduTask.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="android:background">@color/surface</item>
+        <item name="titleTextColor">@color/text_primary</item>
+    </style>
+
+    <style name="Widget.EduTask.Toolbar.Primary" parent="Widget.Material3.Toolbar">
+        <item name="android:background">@color/primary</item>
+        <item name="titleTextColor">@color/on_primary</item>
+    </style>
+
+    <!-- Card Styles -->
+    <style name="Widget.EduTask.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">2dp</item>
+        <item name="strokeWidth">0dp</item>
+    </style>
+
+    <style name="Widget.EduTask.Card.Task" parent="Widget.EduTask.Card">
+        <item name="cardCornerRadius">12dp</item>
+        <item name="cardElevation">1dp</item>
+    </style>
+
+    <!-- Button Styles -->
+    <style name="Widget.EduTask.Button" parent="Widget.Material3.Button">
+        <item name="cornerRadius">12dp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+    </style>
+
+    <style name="Widget.EduTask.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="cornerRadius">12dp</item>
+    </style>
+
+    <!-- FAB Style -->
+    <style name="Widget.EduTask.FAB" parent="Widget.MaterialComponents.ExtendedFloatingActionButton">
+        <item name="backgroundTint">@color/primary</item>
+        <item name="tint">@color/on_primary</item>
+    </style>
+
+    <!-- TextInput Styles -->
+    <style name="Widget.EduTask.TextInputLayout" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+    </style>
+
+    <!-- Chip Styles -->
+    <style name="Widget.EduTask.Chip.Priority.High" parent="Widget.Material3.Chip.Assist">
+        <item name="chipBackgroundColor">@color/priority_high_container</item>
+        <item name="android:textColor">@color/priority_high</item>
+        <item name="chipStrokeColor">@color/priority_high</item>
+    </style>
+
+    <style name="Widget.EduTask.Chip.Priority.Medium" parent="Widget.Material3.Chip.Assist">
+        <item name="chipBackgroundColor">@color/priority_medium_container</item>
+        <item name="android:textColor">@color/priority_medium</item>
+        <item name="chipStrokeColor">@color/priority_medium</item>
+    </style>
+
+    <style name="Widget.EduTask.Chip.Priority.Low" parent="Widget.Material3.Chip.Assist">
+        <item name="chipBackgroundColor">@color/priority_low_container</item>
+        <item name="android:textColor">@color/priority_low</item>
+        <item name="chipStrokeColor">@color/priority_low</item>
+    </style>
+
+    <!-- Text Appearances -->
+    <style name="TextAppearance.EduTask.DisplaySmall" parent="TextAppearance.Material3.DisplaySmall">
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="TextAppearance.EduTask.HeadlineMedium" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="TextAppearance.EduTask.TitleLarge" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="TextAppearance.EduTask.BodyMedium" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+
+    <style name="TextAppearance.EduTask.LabelSmall" parent="TextAppearance.Material3.LabelSmall">
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+
+</resources>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Colors -->
+    <color name="primary">#4F46E5</color>
+    <color name="primary_dark">#3730A3</color>
+    <color name="primary_light">#818CF8</color>
+    <color name="primary_container">#EEF2FF</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_primary_container">#1E1B4B</color>
+
+    <color name="secondary">#06B6D4</color>
+    <color name="secondary_dark">#0E7490</color>
+    <color name="secondary_container">#CFFAFE</color>
+    <color name="on_secondary">#FFFFFF</color>
+
+    <color name="tertiary">#10B981</color>
+    <color name="tertiary_container">#D1FAE5</color>
+    <color name="on_tertiary">#FFFFFF</color>
+
+    <!-- Background & Surface -->
+    <color name="background">#F9FAFB</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F3F4F6</color>
+    <color name="outline">#E5E7EB</color>
+    <color name="outline_variant">#D1D5DB</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#111827</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="text_hint">#9CA3AF</color>
+    <color name="text_on_dark">#FFFFFF</color>
+
+    <!-- Priority Colors -->
+    <color name="priority_high">#EF4444</color>
+    <color name="priority_high_container">#FEE2E2</color>
+    <color name="priority_medium">#F59E0B</color>
+    <color name="priority_medium_container">#FEF3C7</color>
+    <color name="priority_low">#10B981</color>
+    <color name="priority_low_container">#D1FAE5</color>
+
+    <!-- Status Colors -->
+    <color name="status_pending">#6B7280</color>
+    <color name="status_pending_container">#F3F4F6</color>
+    <color name="status_in_progress">#3B82F6</color>
+    <color name="status_in_progress_container">#DBEAFE</color>
+    <color name="status_completed">#10B981</color>
+    <color name="status_completed_container">#D1FAE5</color>
+
+    <!-- Calendar Event Colors -->
+    <color name="event_deadline">#EF4444</color>
+    <color name="event_exam">#F59E0B</color>
+    <color name="event_holiday">#10B981</color>
+    <color name="event_other">#8B5CF6</color>
+
+    <!-- Course Colors Palette -->
+    <color name="course_indigo">#4F46E5</color>
+    <color name="course_cyan">#06B6D4</color>
+    <color name="course_emerald">#10B981</color>
+    <color name="course_amber">#F59E0B</color>
+    <color name="course_rose">#F43F5E</color>
+    <color name="course_violet">#8B5CF6</color>
+    <color name="course_orange">#F97316</color>
+    <color name="course_pink">#EC4899</color>
+    <color name="course_teal">#14B8A6</color>
+    <color name="course_sky">#0EA5E9</color>
+    <color name="course_lime">#84CC16</color>
+    <color name="course_fuchsia">#D946EF</color>
+
+    <!-- Splash -->
+    <color name="splash_background">#4F46E5</color>
+
+    <!-- Pomodoro -->
+    <color name="pomodoro_focus">#EF4444</color>
+    <color name="pomodoro_break">#10B981</color>
+    <color name="pomodoro_background">#1E1B4B</color>
+    <color name="pomodoro_surface">#2D2A5E</color>
+</resources>

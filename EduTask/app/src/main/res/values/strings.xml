@@ -1,0 +1,161 @@
+<resources>
+    <string name="app_name">EduTask</string>
+    <string name="app_tagline">Kelola Tugas Kuliahmu</string>
+
+    <!-- Navigation Labels -->
+    <string name="nav_home">Beranda</string>
+    <string name="nav_tasks">Tugas</string>
+    <string name="nav_calendar">Kalender</string>
+    <string name="nav_statistics">Statistik</string>
+
+    <!-- Home Fragment -->
+    <string name="greeting_morning">Selamat Pagi, 👋</string>
+    <string name="greeting_afternoon">Selamat Siang, 👋</string>
+    <string name="greeting_evening">Selamat Malam, 👋</string>
+    <string name="section_upcoming_deadlines">Deadline Hari Ini</string>
+    <string name="section_recent_tasks">Tugas Terbaru</string>
+    <string name="no_upcoming_deadlines">Tidak ada deadline hari ini 🎉</string>
+    <string name="progress_label">%d%% Selesai</string>
+    <string name="task_count_label">%d dari %d tugas selesai</string>
+
+    <!-- Tasks Fragment -->
+    <string name="tab_all">Semua</string>
+    <string name="tab_active">Aktif</string>
+    <string name="tab_completed">Selesai</string>
+    <string name="search_hint">Cari tugas...</string>
+    <string name="empty_tasks_title">Belum Ada Tugas</string>
+    <string name="empty_tasks_desc">Tambahkan tugas baru dengan menekan tombol + di bawah</string>
+    <string name="empty_completed_title">Belum Ada Tugas Selesai</string>
+    <string name="empty_completed_desc">Selesaikan tugas aktifmu dan tandai sebagai selesai</string>
+
+    <!-- Add/Edit Task -->
+    <string name="title_add_task">Tambah Tugas</string>
+    <string name="title_edit_task">Edit Tugas</string>
+    <string name="hint_task_title">Judul Tugas *</string>
+    <string name="hint_task_description">Deskripsi (opsional)</string>
+    <string name="hint_task_notes">Catatan tambahan</string>
+    <string name="hint_select_course">Pilih Mata Kuliah *</string>
+    <string name="hint_deadline">Deadline *</string>
+    <string name="label_priority">Prioritas</string>
+    <string name="label_reminder">Aktifkan Reminder</string>
+    <string name="hint_reminder_time">Waktu Reminder</string>
+    <string name="btn_save_task">Simpan Tugas</string>
+    <string name="btn_update_task">Perbarui Tugas</string>
+    <string name="priority_high">Tinggi</string>
+    <string name="priority_medium">Sedang</string>
+    <string name="priority_low">Rendah</string>
+    <string name="error_title_required">Judul tugas tidak boleh kosong</string>
+    <string name="error_course_required">Pilih mata kuliah terlebih dahulu</string>
+    <string name="error_deadline_required">Tentukan deadline tugas</string>
+
+    <!-- Task Detail -->
+    <string name="title_task_detail">Detail Tugas</string>
+    <string name="label_deadline">Deadline</string>
+    <string name="label_course">Mata Kuliah</string>
+    <string name="label_status">Status</string>
+    <string name="label_reminder_set">Reminder</string>
+    <string name="label_notes">Catatan</string>
+    <string name="btn_mark_complete">Tandai Selesai</string>
+    <string name="btn_mark_incomplete">Tandai Belum Selesai</string>
+    <string name="btn_start_pomodoro">Mulai Pomodoro</string>
+    <string name="btn_edit">Edit</string>
+    <string name="btn_delete">Hapus</string>
+    <string name="delete_task_confirm_title">Hapus Tugas?</string>
+    <string name="delete_task_confirm_msg">Tugas \"%s\" akan dihapus permanen.</string>
+    <string name="countdown_overdue">Sudah Lewat Deadline!</string>
+    <string name="countdown_today">Deadline Hari Ini!</string>
+    <string name="countdown_days">%d hari lagi</string>
+    <string name="countdown_hours">%d jam lagi</string>
+
+    <!-- Courses -->
+    <string name="title_courses">Mata Kuliah</string>
+    <string name="title_add_course">Tambah Mata Kuliah</string>
+    <string name="title_edit_course">Edit Mata Kuliah</string>
+    <string name="hint_course_name">Nama Mata Kuliah *</string>
+    <string name="hint_course_code">Kode MK (misal: IF-301)</string>
+    <string name="hint_lecturer">Nama Dosen</string>
+    <string name="hint_semester">Semester</string>
+    <string name="hint_sks">SKS</string>
+    <string name="label_pick_color">Pilih Warna Identifikasi</string>
+    <string name="btn_save_course">Simpan Mata Kuliah</string>
+    <string name="empty_courses_title">Belum Ada Mata Kuliah</string>
+    <string name="empty_courses_desc">Tambahkan mata kuliah yang sedang kamu ambil</string>
+    <string name="task_count_badge">%d tugas</string>
+
+    <!-- Calendar -->
+    <string name="title_calendar">Kalender Akademik</string>
+    <string name="section_events_on_date">Event pada %s</string>
+    <string name="no_events_today">Tidak ada event pada tanggal ini</string>
+    <string name="event_type_deadline">Deadline</string>
+    <string name="event_type_exam">Ujian</string>
+    <string name="event_type_holiday">Libur</string>
+    <string name="event_type_other">Lainnya</string>
+
+    <!-- Statistics -->
+    <string name="title_statistics">Statistik</string>
+    <string name="label_completion_rate">Tingkat Penyelesaian</string>
+    <string name="label_tasks_per_course">Tugas per Mata Kuliah</string>
+    <string name="label_this_week">Minggu Ini</string>
+    <string name="label_total">Total</string>
+    <string name="label_active">Aktif</string>
+    <string name="label_completed">Selesai</string>
+    <string name="label_overdue">Terlambat</string>
+
+    <!-- Profile -->
+    <string name="title_profile">Profil Saya</string>
+    <string name="hint_full_name">Nama Lengkap</string>
+    <string name="hint_nim">NIM</string>
+    <string name="hint_university">Perguruan Tinggi</string>
+    <string name="hint_faculty">Fakultas / Jurusan</string>
+    <string name="label_notification_settings">Pengaturan Notifikasi</string>
+    <string name="label_enable_notifications">Aktifkan Notifikasi Reminder</string>
+    <string name="label_default_reminder">Waktu Reminder Default</string>
+    <string name="label_about">Tentang Aplikasi</string>
+    <string name="label_version">Versi %s</string>
+    <string name="btn_save_profile">Simpan Profil</string>
+    <string name="profile_saved">Profil berhasil disimpan</string>
+    <string name="btn_change_photo">Ganti Foto</string>
+
+    <!-- Pomodoro -->
+    <string name="title_pomodoro">Pomodoro Timer</string>
+    <string name="label_focus_session">Sesi Fokus</string>
+    <string name="label_break_session">Istirahat</string>
+    <string name="label_select_task">Pilih Tugas yang Dikerjakan</string>
+    <string name="btn_start">Mulai</string>
+    <string name="btn_pause">Jeda</string>
+    <string name="btn_resume">Lanjutkan</string>
+    <string name="btn_reset">Reset</string>
+    <string name="btn_skip">Lewati</string>
+    <string name="pomodoro_session_done">Sesi selesai! Saatnya istirahat.</string>
+    <string name="break_done">Istirahat selesai! Siap fokus lagi?</string>
+    <string name="sessions_today">%d sesi hari ini</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Kelola Tugas Kuliah</string>
+    <string name="onboarding_desc_1">Catat semua tugasmu dalam satu tempat. Atur prioritas dan pantau progres dengan mudah.</string>
+    <string name="onboarding_title_2">Jangan Sampai Terlambat</string>
+    <string name="onboarding_desc_2">Aktifkan reminder otomatis dan terima notifikasi sebelum deadline tugasmu tiba.</string>
+    <string name="onboarding_title_3">Pantau Progressmu</string>
+    <string name="onboarding_desc_3">Lihat statistik penyelesaian tugas dan tingkatkan produktivitas belajarmu setiap hari.</string>
+    <string name="btn_next">Selanjutnya</string>
+    <string name="btn_skip_onboarding">Lewati</string>
+    <string name="btn_get_started">Mulai Sekarang</string>
+
+    <!-- Common -->
+    <string name="btn_cancel">Batal</string>
+    <string name="btn_confirm">Konfirmasi</string>
+    <string name="btn_ok">OK</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Hapus</string>
+    <string name="action_courses">Mata Kuliah</string>
+    <string name="action_profile">Profil</string>
+    <string name="fab_add_task">Tambah Tugas</string>
+    <string name="fab_add_course">Tambah Mata Kuliah</string>
+    <string name="task_completed_snackbar">Tugas selesai! 🎉</string>
+    <string name="task_deleted_snackbar">Tugas dihapus</string>
+    <string name="undo">Undo</string>
+    <string name="label_no_courses">Belum ada mata kuliah</string>
+    <string name="label_no_task_selected">Belum ada tugas dipilih</string>
+    <string name="label_sessions_today">sesi hari ini</string>
+    <string name="msg_profile_saved">Profil berhasil disimpan</string>
+</resources>
